@@ -2,7 +2,9 @@
 
 ### GET https://omochikaeri.com/api/1.0/restaurants/
 
-response
+レストラン一覧の取得。
+
+#### response
 ```json
 {
     "result": true,
@@ -94,7 +96,9 @@ response
 
 ### GET https://omochikaeri.com/api/1.0/restaurants/{restaurant_id}/menus
 
-response
+メニュー情報の取得。`restaurant_id` は、レストラン一覧情報の `payload.restaurants[].id` に入ってる文字列。
+
+#### response
 ```json
 {
     "result": true,
